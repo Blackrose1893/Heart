@@ -1,2 +1,3 @@
 # Heart
-This is a program which displays heart in Output
+A fun C++ mini-project that prints a heart shape using ASCII art 💖
+ASCII heart generator written in C++.
